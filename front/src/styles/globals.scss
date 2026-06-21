@@ -1,0 +1,49 @@
+@use './tokens/colors' as *;
+@use './tokens/typography' as *;
+@use './tokens/spacing' as *;
+@use './tokens/radius' as *;
+@use './tokens/elevation' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: $font-body;
+  color: $color-ink;
+  background-color: $color-canvas;
+  line-height: $lh-normal;
+}
+
+body {
+  font-size: $fs-body;
+  font-weight: $fw-regular;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-display;
+  font-weight: $fw-bold;
+  line-height: $lh-tight;
+}
+
+h1 { font-size: $fs-hero; }
+h2 { font-size: $fs-section; }
+h3 { font-size: $fs-card; }
+
+a {
+  color: $color-blue;
+  text-decoration: none;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+button {
+  font-family: $font-body;
+  cursor: pointer;
+  border: none;
+  background: none;
+}

@@ -1,0 +1,114 @@
+@use '../../styles/tokens/colors' as *;
+@use '../../styles/tokens/typography' as *;
+@use '../../styles/tokens/spacing' as *;
+@use '../../styles/tokens/radius' as *;
+@use '../../styles/tokens/elevation' as *;
+@use '../../styles/mixins.scss' as *;
+
+.library {
+  width: 100%;
+  padding: $spacing-80 $spacing-40;
+
+  @include media-sm {
+    padding: $spacing-40 $spacing-20;
+  }
+}
+
+.hero {
+  margin-bottom: $gap-section;
+  text-align: center;
+
+  h1 {
+    margin-bottom: $spacing-12;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    font-size: $fs-body-lg;
+    color: $color-muted;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+.controls {
+  @include flex-between;
+  gap: $spacing-24;
+  margin-bottom: $gap-block;
+
+  @include media-sm {
+    flex-direction: column;
+  }
+}
+
+.search {
+  flex: 1;
+  padding: $spacing-12 $spacing-16;
+  border: 1px solid $color-border-mid;
+  border-radius: $radius-sm;
+  font-size: $fs-body;
+  font-family: $font-body;
+  @include transition;
+
+  &:focus {
+    outline: none;
+    border-color: $color-black;
+  }
+}
+
+.filters {
+  display: flex;
+  gap: $spacing-12;
+  margin-bottom: $gap-block;
+  flex-wrap: wrap;
+  align-items: flex-start;
+
+  @include media-sm {
+    flex-direction: row;
+  }
+}
+
+.filterChip {
+  padding: $spacing-12 $spacing-20;
+  border-radius: $radius-pill;
+  border: 1px solid $color-border-mid;
+  background-color: $color-canvas;
+  color: $color-ink;
+  font-size: $fs-body;
+  font-family: $font-body;
+  @include transition;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $color-black;
+    background-color: $color-stone;
+  }
+
+  &.active {
+    background-color: $color-black;
+    color: $color-white;
+    border-color: $color-black;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: $gap-card;
+
+  @include media-sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include media-xs {
+    grid-template-columns: 1fr;
+  }
+}
+
+.empty {
+  @include flex-center;
+  padding: $spacing-80 $spacing-40;
+  text-align: center;
+  color: $color-muted;
+  font-size: $fs-body-lg;
+}

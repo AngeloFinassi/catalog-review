@@ -1,0 +1,43 @@
+@use '../../../styles/tokens/colors' as *;
+@use '../../../styles/tokens/typography' as *;
+@use '../../../styles/tokens/spacing' as *;
+@use '../../../styles/tokens/radius' as *;
+
+.tag {
+  display: inline-block;
+  padding: $spacing-6 $spacing-12;
+  border-radius: $radius-full;
+  font-size: $fs-caption;
+  font-weight: $fw-semibold;
+  font-family: $font-mono;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.loved {
+  background-color: $status-loved;
+  color: $color-white;
+}
+
+.liked {
+  background-color: $status-liked;
+  color: $color-white;
+}
+
+.dropped,
+.queued {
+  background-color: transparent;
+  border: 1px solid $color-muted;
+  color: $color-muted;
+}
+
+.hated {
+    background-color: $status-hated;
+    color: $color-white;
+}
+
+.finished {
+    background-color: $status-finished;
+    color: $color-white;    
+}

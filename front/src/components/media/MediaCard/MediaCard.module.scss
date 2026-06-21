@@ -1,0 +1,120 @@
+@use '../../../styles/tokens/colors' as *;
+@use '../../../styles/tokens/typography' as *;
+@use '../../../styles/tokens/spacing' as *;
+@use '../../../styles/tokens/radius' as *;
+@use '../../../styles/tokens/elevation' as *;
+@use '../../../styles/mixins' as *;
+
+.card {
+  cursor: pointer;
+  @include transition;
+  border-radius: $radius-lg;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $elevation-lift;
+  }
+}
+
+.poster {
+  @include flex-col;
+  background-color: $color-canvas;
+  border: 1px solid $color-border-light;
+  border-radius: $radius-lg;
+  overflow: hidden;
+
+  .cover {
+    width: 100%;
+    padding-bottom: 150%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .placeholder {
+    width: 100%;
+    padding-bottom: 150%;
+    background-color: $color-stone;
+    @include flex-center;
+    font-size: $fs-caption;
+    color: $color-muted;
+    font-weight: $fw-medium;
+  }
+
+  .meta {
+    padding: $spacing-16;
+    @include flex-col;
+    gap: $spacing-12;
+  }
+}
+
+.overlay {
+  position: relative;
+  
+  .cover {
+    width: 100%;
+    padding-bottom: 150%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .overlayContent {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: $spacing-20;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: $color-white;
+    @include flex-col;
+    gap: $spacing-8;
+  }
+
+  .overlayTitle {
+    font-size: $fs-card;
+  }
+
+  .overlayCreator {
+    font-size: $fs-body-sm;
+    opacity: 0.9;
+  }
+}
+
+.row {
+  @include flex-between;
+  padding: $spacing-16;
+  border-bottom: 1px solid $color-border-light;
+  background-color: $color-canvas;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.rowContent {
+  @include flex-between;
+  width: 100%;
+  gap: $spacing-16;
+  align-items: center;
+}
+
+.rowText {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: $fs-body;
+  font-weight: $fw-semibold;
+  margin-bottom: $spacing-4;
+}
+
+.creator {
+  font-size: $fs-body-sm;
+  color: $color-muted;
+}
+
+.footer {
+  @include flex-between;
+  gap: $spacing-8;
+  align-items: center;
+}

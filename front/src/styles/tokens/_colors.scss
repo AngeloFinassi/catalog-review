@@ -1,0 +1,36 @@
+// Brand & Accent
+$color-black: #17171c;
+$color-near-black: #1a1a1f;
+$color-white: #ffffff;
+$color-coral: #e07856;
+$color-blue: #4a90e2;
+$color-green: #003c33;
+$color-navy: #071829;
+$color-red: #c24029;
+$color-blue-dark: #345e8d;
+
+// Surfaces
+$color-canvas: #ffffff;
+$color-stone: #eeece7;
+$color-pale-blue: #f0f6ff;
+$color-pale-green: #f0fdf9;
+
+// Text
+$color-ink: #17171c;
+$color-muted: #666666;
+$color-border-light: #f2f2f2;
+$color-border-mid: #d9d9dd;
+$color-border-utility: #e5e7eb;
+
+// Category accents
+$category-books: $color-coral;
+$category-movies: $color-blue;
+$category-games: $color-green;
+
+// Status colors
+$status-loved: $color-coral;
+$status-liked: $color-blue;
+$status-dropped: $color-muted;
+$status-queued: $color-muted;
+$status-hated: $color-red;
+$status-finished: $color-blue-dark;

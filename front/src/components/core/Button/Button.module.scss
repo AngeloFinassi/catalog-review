@@ -1,0 +1,73 @@
+@use 'sass:color';
+@use '../../../styles/tokens/colors' as *;
+@use '../../../styles/tokens/typography' as *;
+@use '../../../styles/tokens/spacing' as *;
+@use '../../../styles/tokens/radius' as *;
+@use '../../../styles/tokens/elevation' as *;
+@use '../../../styles/mixins' as *;
+
+.button {
+  @include flex-center;
+  gap: $spacing-8;
+  font-family: $font-body;
+  font-weight: $fw-medium;
+  border-radius: $radius-pill;
+  @include transition;
+  cursor: pointer;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+  }
+}
+
+.primary {
+  background-color: $color-black;
+  color: $color-white;
+
+  &:hover:not(:disabled) {
+    background-color: $color-near-black;
+  }
+
+  &:active {
+    opacity: 0.9;
+  }
+}
+
+.secondary {
+  background-color: $color-stone;
+  color: $color-black;
+
+  &:hover:not(:disabled) {
+    background-color: color.scale($color-stone, $lightness: -5%);
+  }
+}
+
+.outline {
+  border: 1px solid $color-border-mid;
+  background-color: transparent;
+  color: $color-black;
+
+  &:hover:not(:disabled) {
+    border-color: $color-black;
+    background-color: $color-stone;
+  }
+}
+
+.sm {
+  font-size: $fs-caption;
+  padding: $spacing-8 $spacing-16;
+}
+
+.md {
+  font-size: $fs-body;
+  padding: $spacing-12 $spacing-24;
+}
+
+.lg {
+  font-size: $fs-body-lg;
+  padding: $spacing-16 $spacing-32;
+}

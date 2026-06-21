@@ -1,0 +1,45 @@
+@use './tokens/elevation' as *;
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@mixin transition($prop: all) {
+  transition: $prop $transition-base;
+}
+
+@mixin focus-ring {
+  outline: none;
+  box-shadow: $elevation-focus;
+}
+
+@mixin media-sm {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+
+@mixin media-xs {
+  @media (max-width: 480px) {
+    @content;
+  }
+}

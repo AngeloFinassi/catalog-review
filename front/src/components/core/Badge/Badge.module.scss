@@ -1,0 +1,61 @@
+@use '../../../styles/tokens/colors' as *;
+@use '../../../styles/tokens/typography' as *;
+@use '../../../styles/tokens/spacing' as *;
+@use '../../../styles/tokens/radius' as *;
+
+.badge {
+  display: inline-block;
+  padding: $spacing-4 $spacing-12;
+  border-radius: $radius-full;
+  font-size: $fs-micro;
+  font-weight: $fw-semibold;
+  font-family: $font-mono;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filled {
+  color: $color-white;
+}
+
+.outline {
+  border: 1px solid $color-border-mid;
+  color: $color-ink;
+  background-color: transparent;
+}
+
+.coral {
+  background-color: $status-loved;
+
+  &.outline {
+    border-color: $status-loved;
+    color: $status-loved;
+  }
+}
+
+.blue {
+  background-color: $status-liked;
+
+  &.outline {
+    border-color: $status-liked;
+    color: $status-liked;
+  }
+}
+
+.green {
+  background-color: $category-games;
+
+  &.outline {
+    border-color: $category-games;
+    color: $category-games;
+  }
+}
+
+.ink {
+  background-color: $color-ink;
+
+  &.outline {
+    border-color: $color-ink;
+    color: $color-ink;
+  }
+}
