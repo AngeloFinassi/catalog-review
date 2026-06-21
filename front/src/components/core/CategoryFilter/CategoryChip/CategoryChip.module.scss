@@ -1,0 +1,82 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: 1px solid;
+  font-size: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background 200ms ease-in-out, color 200ms ease-in-out;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  .count {
+    font-weight: 300;
+    opacity: 0.7;
+  }
+}
+
+.all {
+  background-color: transparent;
+
+  &.active {
+    background-color: #000000;
+    color: #ffffff;
+    border-color: #000000;
+    font-weight: 600;
+  }
+}
+
+.books {
+  color: #ff7759;
+  background-color: #FFF1ED;
+  border-color: #FFD4C4;
+
+  &:hover:not(.active) {
+    background-color: #FFD4C4;
+  }
+
+  &.active {
+    background-color: #ff7759;
+    color: #ffffff;
+    border-color: #ff7759;
+  }
+}
+
+.movies {
+  color: #1863DC;
+  background-color: #F1F5FF;
+  border-color: #CDDDFF;
+
+  &:hover:not(.active) {
+    background-color: #B3D7FF;
+  }
+
+  &.active {
+    background-color: #1863DC;
+    color: #ffffff;
+    border-color: #1863DC;
+  }
+}
+
+.games {
+  color: #0E483E;
+  background-color: #EDFCE9;
+  border-color: #B8E5D0;
+
+  &:hover:not(.active) {
+    background-color: #B8E5D0;
+  }
+
+  &.active {
+    background-color: #0E483E;
+    color: #ffffff;
+    border-color: #0E483E;
+  }
+}

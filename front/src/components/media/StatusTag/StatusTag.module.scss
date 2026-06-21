@@ -1,43 +1,57 @@
-@use '../../../styles/tokens/colors' as *;
-@use '../../../styles/tokens/typography' as *;
-@use '../../../styles/tokens/spacing' as *;
-@use '../../../styles/tokens/radius' as *;
-
 .tag {
-  display: inline-block;
-  padding: $spacing-6 $spacing-12;
-  border-radius: $radius-full;
-  font-size: $fs-caption;
-  font-weight: $fw-semibold;
-  font-family: $font-mono;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'Space Mono', monospace;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   white-space: nowrap;
+  border: 2px solid;
 }
 
+.icon {
+  display: inline-flex;
+  align-items: center;
+  font-size: 16px;
+  line-height: 1;
+}
+
+// Loved - Coral
 .loved {
-  background-color: $status-loved;
-  color: $color-white;
+  background-color: #FFF1ED;
+  color: #ff7759;
+  border-color: #ff7759;
 }
 
+// Liked - Blue
 .liked {
-  background-color: $status-liked;
-  color: $color-white;
+  background-color: #F1F5FF;
+  color: #1863DC;
+  border-color: #1863DC;
 }
 
+// Dropped & Queued - Gray
 .dropped,
 .queued {
   background-color: transparent;
-  border: 1px solid $color-muted;
-  color: $color-muted;
+  border: 2px solid #93939f;
+  color: #93939f;
 }
 
+// Hated - Red
 .hated {
-    background-color: $status-hated;
-    color: $color-white;
+  background-color: #FFE5E5;
+  color: #d64545;
+  border-color: #d64545;
 }
 
+// Finished - Blue
 .finished {
-    background-color: $status-finished;
-    color: $color-white;    
+  background-color: #F1F5FF;
+  color: #1863DC;
+  border-color: #1863DC;
 }

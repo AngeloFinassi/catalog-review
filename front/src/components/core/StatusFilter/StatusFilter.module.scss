@@ -1,0 +1,40 @@
+.statusFilters {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #d9d9dd;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.statusLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #93939f;
+  font-size: 14px;
+  margin-right: 4px;
+}
+
+.statusButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 2px;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  color: #93939f;
+  text-transform: capitalize;
+  transition: color 150ms ease-in-out;
+
+  &:hover {
+    color: #17171c;
+  }
+
+  &.activeStatus {
+    color: #17171c;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}

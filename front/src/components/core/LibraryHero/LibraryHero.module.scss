@@ -1,0 +1,29 @@
+.initialText {
+  margin-bottom: 60px;
+}
+
+.metadata {
+  font-size: 14px;
+  font-weight: 500;
+  color: #75758A;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 24px;
+}
+
+.hero {
+  margin-bottom: 80px;
+  text-align: left;
+
+  h1 {
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    font-size: 18px;
+    color: #666666;
+    max-width: 600px;
+    text-align: left;
+  }
+}

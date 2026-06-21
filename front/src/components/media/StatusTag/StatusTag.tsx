@@ -16,7 +16,23 @@ const statusLabels: Record<Status, string> = {
   hated: 'Hated'
 };
 
+const statusIcons: Record<Status, string> = {
+  loved: '❤️',
+  liked: '👍',
+  finished: '✅',
+  dropped: '⛔',
+  queued: '⏳',
+  hated: '👎'
+};
+
 export const StatusTag: React.FC<StatusTagProps> = ({ status }) => {
   const className = `${styles.tag} ${styles[status]}`;
-  return <span className={className}>{statusLabels[status]}</span>;
+  const icon = statusIcons[status];
+  
+  return (
+    <span className={className}>
+      <span className={styles.icon}>{icon}</span>
+      {statusLabels[status]}
+    </span>
+  );
 };

@@ -1,61 +1,99 @@
-@use '../../../styles/tokens/colors' as *;
-@use '../../../styles/tokens/typography' as *;
-@use '../../../styles/tokens/spacing' as *;
-@use '../../../styles/tokens/radius' as *;
-
 .badge {
-  display: inline-block;
-  padding: $spacing-4 $spacing-12;
-  border-radius: $radius-full;
-  font-size: $fs-micro;
-  font-weight: $fw-semibold;
-  font-family: $font-mono;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: 'Space Mono', monospace;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  border: 2px solid;
+  white-space: nowrap;
 }
 
 .filled {
-  color: $color-white;
+  color: #ffffff;
 }
 
 .outline {
-  border: 1px solid $color-border-mid;
-  color: $color-ink;
+  border: 2px solid;
+  color: #17171c;
   background-color: transparent;
 }
 
+// Coral - Books/Loved
 .coral {
-  background-color: $status-loved;
+  background-color: #FFF1ED;
+  color: #FF775D;
+  border-color: #ff7759;
+
+  &.filled {
+    background-color: #ff7759;
+    color: #ffffff;
+    border-color: #ff7759;
+  }
 
   &.outline {
-    border-color: $status-loved;
-    color: $status-loved;
+    border-color: #ff7759;
+    color: #ff7759;
+    background-color: transparent;
   }
 }
 
+// Blue - Movies/Liked
 .blue {
-  background-color: $status-liked;
+  background-color: #F1F5FF;
+  color: #1863DC;
+  border-color: #1863DC;
+
+  &.filled {
+    background-color: #1863DC;
+    color: #ffffff;
+    border-color: #1863DC;
+  }
 
   &.outline {
-    border-color: $status-liked;
-    color: $status-liked;
+    border-color: #1863DC;
+    color: #1863DC;
+    background-color: transparent;
   }
 }
 
+// Green - Games
 .green {
-  background-color: $category-games;
+  background-color: #EDFCE9;
+  color: #0E483E;
+  border-color: #0E483E;
+
+  &.filled {
+    background-color: #0E483E;
+    color: #ffffff;
+    border-color: #0E483E;
+  }
 
   &.outline {
-    border-color: $category-games;
-    color: $category-games;
+    border-color: #0E483E;
+    color: #0E483E;
+    background-color: transparent;
   }
 }
 
+// Ink - Default
 .ink {
-  background-color: $color-ink;
+  background-color: #17171c;
+  color: #ffffff;
+  border-color: #17171c;
+
+  &.filled {
+    background-color: #17171c;
+    color: #ffffff;
+    border-color: #17171c;
+  }
 
   &.outline {
-    border-color: $color-ink;
-    color: $color-ink;
+    border-color: #17171c;
+    color: #17171c;
+    background-color: transparent;
   }
 }

@@ -1,22 +1,17 @@
-@use 'sass:color';
-@use '../../../styles/tokens/colors' as *;
-@use '../../../styles/tokens/typography' as *;
-@use '../../../styles/tokens/spacing' as *;
-@use '../../../styles/tokens/radius' as *;
-@use '../../../styles/tokens/elevation' as *;
-@use '../../../styles/mixins' as *;
-
 .button {
-  @include flex-center;
-  gap: $spacing-8;
-  font-family: $font-body;
-  font-weight: $fw-medium;
-  border-radius: $radius-pill;
-  @include transition;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  border-radius: 32px;
+  transition: all 160ms cubic-bezier(0.2, 0, 0, 1);
   cursor: pointer;
 
   &:focus-visible {
-    @include focus-ring;
+    outline: none;
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #17171c;
   }
 
   &:disabled {
@@ -25,11 +20,11 @@
 }
 
 .primary {
-  background-color: $color-black;
-  color: $color-white;
+  background-color: #17171c;
+  color: #ffffff;
 
   &:hover:not(:disabled) {
-    background-color: $color-near-black;
+    background-color: #1a1a1f;
   }
 
   &:active {
@@ -38,36 +33,36 @@
 }
 
 .secondary {
-  background-color: $color-stone;
-  color: $color-black;
+  background-color: #eeece7;
+  color: #17171c;
 
   &:hover:not(:disabled) {
-    background-color: color.scale($color-stone, $lightness: -5%);
+    background-color: #e3e1db;
   }
 }
 
 .outline {
-  border: 1px solid $color-border-mid;
+  border: 1px solid #d9d9dd;
   background-color: transparent;
-  color: $color-black;
+  color: #17171c;
 
   &:hover:not(:disabled) {
-    border-color: $color-black;
-    background-color: $color-stone;
+    border-color: #17171c;
+    background-color: #eeece7;
   }
 }
 
 .sm {
-  font-size: $fs-caption;
-  padding: $spacing-8 $spacing-16;
+  font-size: 12px;
+  padding: 8px 16px;
 }
 
 .md {
-  font-size: $fs-body;
-  padding: $spacing-12 $spacing-24;
+  font-size: 16px;
+  padding: 12px 24px;
 }
 
 .lg {
-  font-size: $fs-body-lg;
-  padding: $spacing-16 $spacing-32;
+  font-size: 18px;
+  padding: 16px 32px;
 }
